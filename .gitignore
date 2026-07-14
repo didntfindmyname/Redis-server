@@ -1,0 +1,7 @@
+build/
+out/
+*.exe
+*.obj
+*.o
+*.pdb
+dump.my_rdb
